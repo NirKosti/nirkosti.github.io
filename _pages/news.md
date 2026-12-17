@@ -5,7 +5,7 @@ permalink: /news/
 ---
 
 ### 2026
-**November 2026** - New article with David Levi-Faur accepted in *Governance*: The Politics of Discretion and the Role of Judicial Review in Democratic Governance.
+**November 2026** - New article accepted in *Governance*: [The Politics of Discretion and the Role of Judicial Review in Democratic Governance](https://doi.org/10.1111/gove.70165).
 
 **October 2026** - Organising ["The Simplified State?"](https://ecpr.eu/Events/Event/WorkshopDetails/18071), a workshop with Yves Steinebach at the ECPR Joint Sessions in Trieste, 1–4 June 2027. Call for papers open — deadline 14 December 2026.
 
